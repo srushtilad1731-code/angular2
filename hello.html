@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="myApp">
+<head>
+  <meta charset="UTF-8">
+  <title>AngularJS Hello World</title>
+  <!-- Import AngularJS -->
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-controller="MainController">
+
+  <h1>{{ message }}</h1>
+
+  <script>
+    // Define AngularJS module
+    var app = angular.module("myApp", []);
+
+    // Define Controller
+    app.controller("MainController", function($scope) {
+      $scope.message = "Hello, AngularJS!";
+    });
+  </script>
+</body>
+</html>
